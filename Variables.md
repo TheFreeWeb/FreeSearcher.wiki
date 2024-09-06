@@ -22,3 +22,25 @@ And for the "east blue" saga you would type
 _____
 search-manga-one-piece.volumes-east-blue
 _____
+
+A more advanced breakdown is: 
+
+______________
+Variable 1 is the action. Currently this includes
+
+Search
+
+Variable 2 is the type of media. Currently, this includes
+
+Manga Novel Show Movie Text
+
+Variable 3 is the name of the media. multiple words are separated by a dash.
+
+Variable 4 is the section of media. This is seperated by a dot. This includes:
+
+Episodes Volumes Chapters Parts Sections Books
+
+Variable 5 is the number of media. Usually this is a number, but special variables include:
+
+All Season(number) Or some type of other categorization.
+________
